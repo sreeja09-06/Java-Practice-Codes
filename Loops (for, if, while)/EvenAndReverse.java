@@ -1,17 +1,22 @@
 class EvenAndReverse {
-	public static void main(String[] args) {
-		for (int number = 1; number <= 100; number++) {
-			System.out.print(number + " ");
+	public static void main(String[] args){
+		for(int i = 1; i <=100; i++){
+			System.out.print(i + " ");
 		}
 		System.out.println();
 
-		for (int number = 2; number <= 100; number += 2) {
-			System.out.print(number + " ");
+		for(int i = 2; i <= 100; i+=2){
+			System.out.print(i + " ");
+		}
+		System.out.println();
+		
+		for(int i = 100; i >= 1; i--){
+			System.out.print(i + " ");
 		}
 		System.out.println();
 
-		for (int number = 100; number >= 1; number--) {
-			System.out.print(number + " ");
+		for(int i = 100; i>=2; i -= 2){
+			System.out.print(i + " ");
 		}
 		System.out.println();
 	}

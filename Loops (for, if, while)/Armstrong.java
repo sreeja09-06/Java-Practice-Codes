@@ -2,9 +2,9 @@ import java.util.Scanner;
 
 public class Armstrong {
 	public static void main(String[] args) {
-		Scanner scanner = new Scanner(System.in);
+		Scanner sc = new Scanner(System.in);
 		System.out.print("Enter a non-negative integer: ");
-		int number = scanner.nextInt();
+		int number = sc.nextInt();
 
 		if (number < 0) {
 			System.out.println(number + " is not an Armstrong number.");
@@ -30,6 +30,11 @@ public class Armstrong {
 			}
 		}
 
-		scanner.close();
+		sc.close();
 	}
 }
+
+
+
+
+
